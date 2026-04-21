@@ -191,14 +191,6 @@ Crop: Tomato | Soil: Loamy | Stage: Flowering | Area: 2 acres
 
 ---
 
-## 🌍 Language Support
-
-| Feature | English | Tamil (தமிழ்) | Malayalam (മലയാളം) |
-|---|---|---|---|
-| Chatbot | ✅ | ✅ | ✅ |
-| Alert Reading (Voice) | ✅ | ✅ | ✅ |
-| Alert Text Display | ✅ | ✅ | ✅ |
-
 > 💡 For Tamil/Malayalam voice output, install the respective language voice pack in:
 > **Windows Settings → Time & Language → Speech → Add Voices**
 
