@@ -6,23 +6,16 @@ Agri-Sakhi is a full-stack AI-powered web application designed to help Indian fa
 
 ---
 
-## 📸 Screenshots
 
-| Dashboard | AI Chatbot | Crop Recommendation |
-|---|---|---|
-| Live weather, stats, alerts | Tamil/English/Malayalam chat | Soil × Season based AI recommendation |
+<img width="1916" height="903" alt="Screenshot 2026-04-16 184053" src="https://github.com/user-attachments/assets/ee231ea5-8039-4248-951c-879fabbd29dc" />
 
-| Image Generator | Scheme Alerts | Fertilizer Guide |
-|---|---|---|
-| Growth stage AI images | Voice reading in 3 languages | NPK dosage + cost estimate |
 
----
+
 
 ## ✨ Features
 
 - 🤖 **AI Chatbot** — Ask farming questions in Tamil,Malayalam or English. Auto language detection + translation
-- 🌾 **Crop Recommendation** — Soil type × Season × Rainfall × Temperature based recommendations
-- 🧪 **Fertilizer Guide** — Exact NPK dosage, split application schedule, cost estimate per acre
+- 🌾 **Crop Recommendation** — Soil type × Season × Rainfall × Temperature based recommendations and fertilizer recommendation is also available
 - 🔬 **Disease Detection** — Upload plant photo → get disease name + treatment protocol
 - 🎨 **AI Image Generator** — Generates crop growth stage images (seed → harvest) using Stability AI
 - 🔔 **Scheme Alerts** — Weather, PM-KISAN, PMFBY, subsidy alerts with 🔊 voice reading
@@ -205,7 +198,6 @@ Crop: Tomato | Soil: Loamy | Stage: Flowering | Area: 2 acres
 | Chatbot | ✅ | ✅ | ✅ |
 | Alert Reading (Voice) | ✅ | ✅ | ✅ |
 | Alert Text Display | ✅ | ✅ | ✅ |
-| Voice Input | ✅ | ✅ | ❌ |
 
 > 💡 For Tamil/Malayalam voice output, install the respective language voice pack in:
 > **Windows Settings → Time & Language → Speech → Add Voices**
@@ -308,29 +300,5 @@ curl "http://127.0.0.1:8000/crop/recommend?soil=Black&season=Kharif&rainfall=900
 
 ---
 
-## 👩‍💻 Author
-
-**Sudhikshaa R**
-Sulur, Tamil Nadu, India
-Academic Year: 2025–2026
-
----
-
-## 📄 License
-
-This project is developed for academic purposes.
-Agricultural data sourced from TNAU, ICAR, and Ministry of Agriculture, Government of India.
-
----
-
-## 🙏 Acknowledgements
-
-- **TNAU (Tamil Nadu Agricultural University)** — Crop production guides and fertilizer recommendations
-- **ICAR** — National fertilizer use guidelines
-- **Stability AI** — Image generation API
-- **Google Translate** — Multilingual translation via deep-translator
-- **FastAPI & React communities** — Open source frameworks
-
----
 
 *Made with 🌿 for Indian Farmers*
