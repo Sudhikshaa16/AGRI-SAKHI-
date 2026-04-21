@@ -20,7 +20,7 @@ Agri-Sakhi is a full-stack AI-powered web application designed to help Indian fa
 
 ## ✨ Features
 
-- 🤖 **AI Chatbot** — Ask farming questions in Tamil, Hindi, or English. Auto language detection + translation
+- 🤖 **AI Chatbot** — Ask farming questions in Tamil,Malayalam or English. Auto language detection + translation
 - 🌾 **Crop Recommendation** — Soil type × Season × Rainfall × Temperature based recommendations
 - 🧪 **Fertilizer Guide** — Exact NPK dosage, split application schedule, cost estimate per acre
 - 🔬 **Disease Detection** — Upload plant photo → get disease name + treatment protocol
