@@ -1,0 +1,14 @@
+import os
+
+def load_documents(folder="data/agriculture_docs"):
+
+    docs = []
+
+    for file in os.listdir(folder):
+
+        if file.endswith(".txt"):
+
+            with open(os.path.join(folder, file), "r", encoding="utf-8") as f:
+                docs.append(f.read())
+
+    return docs

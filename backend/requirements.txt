@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+openai
+transformers
+torch
+pydantic
+requests
+pillow
+opencv-python
+scikit-learn
+numpy
+pandas
