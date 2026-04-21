@@ -2,7 +2,7 @@
 
 > *"Sakhi" means "Friend" — Your AI Farming Friend for Tamil Nadu & India*
 
-Agri-Sakhi is a full-stack AI-powered web application designed to help Indian farmers with crop recommendations, fertilizer guidance, plant disease detection, AI-generated crop growth visuals, multilingual chatbot support, and government scheme alerts with voice reading in Tamil, English, and Malayalam.
+Agri-Sakhi is a full-stack AI-powered web application designed to help Indian farmers with crop recommendations, fertilizer guidance, plant disease detection, AI-generated crop growth visuals, multilingual chatbot support, and government scheme alerts with voice reading in English.
 
 ---
 
